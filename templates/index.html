@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Shahu Love App</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<h1 class="title">❤️ Welcome Shahu You Are My Everything ❤️</h1>
+
+<h2 class="heartbeat">I LOVE YOU SHAHU ❤️</h2>
+
+<h2 id="timeMessage"></h2>
+
+<h2 id="loveTime"></h2>
+
+<button onclick="randomQuote()">Random Quote</button>
+<div id="quoteBox"></div>
+
+<button onclick="surprise()">Surprise</button>
+<button onclick="goodMorning()">Good Morning</button>
+<button onclick="hug()">Hug</button>
+<button onclick="kiss()">Kiss</button>
+<button onclick="romanticPopup()">Romantic Popup</button>
+<button onclick="openMemories()">Memories</button>
+<button onclick="promise()">Love Promise</button>
+
+<br><br>
+
+<!-- Photo Slideshow -->
+<img id="slidePhoto" src="1.jpeg" width="250">
+
+<div class="quoteBox">
+
+<p id="quote">Click button to see love quote 💖</p>
+
+<button onclick="newQuote()">💖 New Quote</button>
+<button onclick="saveQuote()">💾 Save Quote</button>
+
+</div>
+
+<h3 id="loveTimer"></h3>
+
+<br>
+
+<button onclick="missYou()">💖 Miss You</button>
+<button onclick="openLoveLetter()">💌 Love Letter</button>
+<button onclick="openProposal()">💍 Proposal</button>
+<button onclick="openGallery()">📸 Photos</button>
+
+<br>
+
+<button onclick="playMusic()">🎵 Play Music</button>
+<button onclick="pauseMusic()">⏸ Pause Music</button>
+
+<br>
+
+<button onclick="installApp()">📱 Install Love App</button>
+
+<!-- PHOTO SLIDESHOW -->
+
+<div class="slideshow">
+
+<img id="slide" src="/static/photos/1.jpeg">
+
+</div>
+
+<!-- GALLERY -->
+
+<div id="gallery" class="gallery"></div>
+
+<!-- LOVE LETTER -->
+
+<div id="letterPopup" class="popup">
+
+<div class="popupContent">
+
+<h2>💌 My Love Letter</h2>
+
+<p>
+Shahu ❤️  
+You are the most beautiful part of my life.  
+Every moment with you is magical.  
+I promise to love you forever. 💖
+</p>
+
+<button onclick="closeLetter()">Close</button>
+
+</div>
+
+</div>
+
+<!-- PROPOSAL -->
+
+<div id="proposalPopup" class="popup">
+
+<div class="popupContent">
+
+<h2>💍 Will You Marry Me Shahu?</h2>
+
+<button onclick="yesLove()">YES ❤️</button>
+<button id="noBtn" onmouseover="moveNo()">NO 😅</button>
+<button onclick="showLoveMessage()">Love Message</button>
+<button onclick="hugMessage()">Hug</button>
+<button onclick="kissMessage()">Kiss</button>
+<button onclick="missYou()">Miss You</button>
+<button onclick="goodMorning()">Good Morning</button>
+<button onclick="goodNight()">Good Night</button>
+<button onclick="promiseLove()">Promise</button>
+<button onclick="foreverLove()">Forever Love</button>
+<button onclick="heartBeat()">Heartbeat</button>
+<button onclick="smileMessage()">Smile</button>
+<button onclick="loveQuiz()">Love Quiz</button>
+<button onclick="compliment()">Compliment</button>
+<button onclick="moodCheck()">Mood Check</button>
+<button onclick="secretMessage()">Secret</button>
+<button onclick="randomHeart()">Heart</button>
+<button onclick="cuteLine()">Cute Line</button>
+<button onclick="loveFact()">Love Fact</button>
+<button onclick="specialNote()">Special Note</button>
+<button onclick="surpriseLove()">Surprise</button>
+<button onclick="dreamGirl()">Dream Girl</button>
+<button onclick="openGallery()">Open Gallery</button>
+<button onclick="closeGallery()">Close Gallery</button>
+<button onclick="randomQuote()">Random Quote</button>
+<button onclick="loveCounter()">Love Counter</button>
+<button onclick="changeBackground()">Pink Mode</button>
+<button onclick="resetBackground()">Normal Mode</button>
+<button onclick="showTime()">Show Time</button>
+<button onclick="heartRain()">Heart Rain</button>
+<button onclick="surpriseButton()">Surprise</button>
+<button onclick="specialMessage()">Special Message</button>
+ 
+<br><br>
+
+<button onclick="loveMessage()">Love Message</button>
+
+<button onclick="darkTheme()">Dark Theme</button>
+<button onclick="pinkTheme()">Pink Theme</button>
+
+<button onclick="saveQuote()">Save Quote</button>
+<button onclick="showSavedQuote()">Show Saved Quote</button>
+
+<button onclick="scrollMessage()">Scroll Love</button>
+<div id="scrollText"></div>
+
+<button onclick="goodNight()">Good Night</button>
+
+<button onclick="randomEmoji()">Send Love Emoji</button>
+
+<button onclick="secret()">Secret Message</button>
+
+<!-- Heartbeat Love -->
+<h1 id="heartBeat">❤️ I LOVE YOU SHAHU ❤️</h1>
+
+<br>
+
+<button onclick="installApp()" id="installBtn">📱 Install Love App</button>
+
+<br><br>
+
+<button onclick="playMusic()">🎵 Play Music</button>
+<button onclick="pauseMusic()">⏸ Pause Music</button>
+
+<audio id="bgMusic" src="song.mp3"></audio>
+
+<br><br>
+
+<button onclick="proposal()">💍 Proposal</button>
+
+<button onclick="missYou()">💖 Miss You</button>
+
+<button onclick="romanticAlert()">💌 Romantic Message</button>
+
+<button onclick="surprise()">🎁 Surprise</button>
+
+<br><br>
+
+<br><br>
+
+<h2 id="quoteBox">I love you ❤️</h2>
+
+<br>
+
+<button onclick="openLetter()">💌 Love Letter</button>
+<button onclick="lovePopup()">💖 Love Message</button>
+
+<button onclick="memory()">📸 Memories</button>
+
+<button onclick="hug()">🤗 Hug</button>
+<button onclick="kiss()">😘 Kiss</button>
+
+<button onclick="goodMorning()">🌞 Good Morning</button>
+<button onclick="goodNight()">🌙 Good Night</button>
+
+<br><br>
+
+<div id="loveLetter" style="display:none;background:pink;padding:20px">
+
+<h2>💌 Love Letter</h2>
+
+<p>
+My dear Shahu ❤️  
+You are the most beautiful part of my life.  
+Every moment with you feels magical.  
+I promise to love you forever 💖
+</p>
+
+<button onclick="closeLetter()">Close</button>
+
+</div>
+
+
+<br><br>
+
+<!-- Slideshow -->
+
+<div>
+
+<img class="slide" src="photos/1.jpeg" width="250">
+<img class="slide" src="photos/2.jpeg" width="250">
+<img class="slide" src="photos/3.jpeg" width="250">
+<img class="slide" src="photos/4.jpeg" width="250">
+<img class="slide" src="photos/5.jpeg" width="250">
+
+</div>
+
+<br><br>
+
+<h2 id="loveDays">❤️ Together forever</h2>
+
+<br>
+
+<button onclick="playMusic()">🎵 Play Music</button>
+<button onclick="pauseMusic()">⏸ Pause Music</button>
+
+<br><br>
+
+<button onclick="saveQuote()">💾 Save Quote</button>
+<button onclick="showSavedQuote()">📂 Saved Quote</button>
+
+<br><br>
+
+<button onclick="missYou()">💖 Miss You</button>
+<button onclick="proposal()">💍 Proposal</button>
+
+<br><br>
+
+<button onclick="surprise()">🎁 Surprise</button>
+<button onclick="compliment()">💗 Compliment</button>
+
+<br><br>
+
+<button onclick="cuteMsg()">😍 Cute Message</button>
+<button onclick="promise()">❤️ Forever Promise</button>
+
+
+<br><br>
+
+<audio id="bgMusic" loop>
+
+<source src="song.mp3" type="audio/mpeg">
+
+</audio>
+
+<h1 class="heartbeat">❤️ I LOVE YOU SHAHU ❤️</h1>
+
+<h2 id="timeMessage"></h2>
+
+<br>
+
+<button id="installBtn">📱 Install Love App</button>
+
+<br><br>
+
+<h2>📸 Our Memories</h2>
+
+<div class="gallery">
+
+<img src="static/photos/1.jpeg">
+<img src="static/photos/2.jpeg">
+<img src="static/photos/3.jpeg">
+<img src="static/photos/4.jpeg">
+<img src="static/photos/5.jpeg">
+<img src="static/photos/6.jpeg">
+<img src="static/photos/7.jpeg">
+<img src="static/photos/8.jpeg">
+<img src="static/photos/9.jpeg">
+<img src="static/photos/10.jpeg">
+<img src="static/photos/11.jpeg">
+<img src="static/photos/12.jpeg">
+<img src="static/photos/13.jpeg">
+<img src="static/photos/14.jpeg">
+<img src="static/photos/15.jpeg">
+
+</div>
+
+<br>
+
+<div id="quoteBox"></div>
+
+<footer>
+
+💖 Made with Love by Nihal for Shahu 💖
+
+</footer>
+
+<button onclick="openGallery()">📸 Open Gallery</button>
+<button onclick="closeGallery()">❌ Close Gallery</button>
+
+<div id="gallery" style="display:none">
+
+<img src="photos/1.jpeg" width="150">
+<img src="photos/2.jpeg" width="150">
+<img src="photos/3.jpeg" width="150">
+<img src="photos/4.jpeg" width="150">
+<img src="photos/5.jpeg" width="150">
+
+</div>
+
+<div id="gallery" style="display:none">
+
+<img src="1.jpeg" width="120">
+<img src="2.jpeg" width="120">
+<img src="3.jpeg" width="120">
+<img src="4.jpeg" width="120">
+<img src="5.jpeg" width="120">
+<img src="6.jpeg" width="120">
+<img src="7.jpeg" width="120">
+<img src="8.jpeg" width="120">
+<img src="9.jpeg" width="120">
+<img src="10.jpeg" width="120">
+<img src="11.jpeg" width="120">
+<img src="12.jpeg" width="120">
+<img src="13.jpeg" width="120">
+<img src="14.jpeg" width="120">
+<img src="15.jpeg" width="120">
+
+</div>
+
+</div>
+
+</div>
+<!-- Music Player -->
+<audio id="song" src="song.mp3"></audio>
+
+<button onclick="playMusic()">Play Music</button>
+<button onclick="pauseMusic()">Pause Music</button>
+<button onclick="stopMusic()">Stop Music</button>
+
+<button onclick="loveLetter()">Love Letter</button>
+<button onclick="proposal()">Proposal</button>
+<button onclick="missYou()">Miss You</button>
+<button onclick="sweetNotify()">Sweet Notification</button>
+<button onclick="goodNight()">Good Night</button>
+
+<!-- Photo Viewer -->
+<div id="photoViewer" style="display:none">
+
+<button onclick="closePhoto()">Close Photo</button>
+
+<img id="bigPhoto" width="300">
+
+</div>
+
+<!-- Photo Gallery -->
+<img src="1.jpeg" width="100" onclick="openPhoto(1)">
+<img src="2.jpeg" width="100" onclick="openPhoto(2)">
+<img src="3.jpeg" width="100" onclick="openPhoto(3)">
+<img src="4.jpeg" width="100" onclick="openPhoto(4)">
+<img src="5.jpeg" width="100" onclick="openPhoto(5)">
+<img src="6.jpeg" width="100" onclick="openPhoto(6)">
+<img src="7.jpeg" width="100" onclick="openPhoto(7)">
+<img src="8.jpeg" width="100" onclick="openPhoto(8)">
+<img src="9.jpeg" width="100" onclick="openPhoto(9)">
+<img src="10.jpeg" width="100" onclick="openPhoto(10)">
+<img src="11.jpeg" width="100" onclick="openPhoto(11)">
+<img src="12.jpeg" width="100" onclick="openPhoto(12)">
+<img src="13.jpeg" width="100" onclick="openPhoto(13)">
+<img src="14.jpeg" width="100" onclick="openPhoto(14)">
+<img src="15.jpeg" width="100" onclick="openPhoto(15)">
+
+<audio id="music">
+<source src="{{ url_for('static', filename='song.mp3') }}">
+</audio>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>
